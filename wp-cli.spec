@@ -2,7 +2,7 @@
 # http://opensource.org/licenses/MIT
 
 Name: wp-cli
-Version: 2.12.0
+Version: 3.0.1
 Release: 1%{?dist}
 # EPEL now builds a shitty wp-cli that requires Apache to be installed - we don't want this:
 Epoch: 1
@@ -88,6 +88,9 @@ modules with the %{name} command in bash shell.
 
 
 %changelog
+* Wed Dec 02 2026 Danila Vershinin <info@getpagespeed.com> 3.0.1-1
+- release 3.0.1
+
 * Wed May 07 2025 Danila Vershinin <info@getpagespeed.com> 2.12.0-1
 - release 2.12.0
 
